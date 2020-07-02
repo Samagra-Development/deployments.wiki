@@ -9,7 +9,7 @@ As a precursor, [Docker](https://www.docker.com/) needs to be installed on the s
 
 
 ## List of Installations
-- [Metbase](https://github.com/Samagra-Development/deployments/wiki/Metbase)
+- [Metabase](https://github.com/Samagra-Development/deployments/wiki/Metbase)
 
 
 
